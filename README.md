@@ -1,20 +1,31 @@
-# Associate Data Analyst in SQL — Track repository
+# SQL Career Track
 
-This repo mirrors the DataCamp "Associate Data Analyst in SQL" track.
-Each course folder contains submodule folders and a README.md where I document exercises, code and progress.
+## About This Track
+This repository documents comprehensive learning progress through DataCamp’s *Associate Data Analyst in SQL* career track. It’s designed to showcase not just completion, but actual skills: SQL querying, data manipulation, relational joins, and project-based analysis. 
+
+From DataCamp, this track equips learners to:  
+- extract, aggregate, filter, and join data from relational databases;  
+- apply subqueries, window functions, and PostgreSQL-specific functions;  
+- explore and analyze datasets to draw insights;  
+- and communicate results in a clean, visual, business-oriented way. :contentReference[oaicite:0]{index=0}
 
 ## Courses
-- [01 Introduction to SQL](01_Introduction_to_SQL/)
-- [02 Intermediate SQL](02_Intermediate_SQL/)
-- [03 Project - Analyzing Students' Mental Health](03_Project_Analyzing_Students_Mental_Health/)
-- [04 Joining Data in SQL](04_Joining_Data_in_SQL/)
-- [05 Data Manipulation in SQL](05_Data_Manipulation_in_SQL/)
-- [06 PostgreSQL Summary Stats and Window Functions](06_PostgreSQL_Summary_Stats_and_Window_Functions/)
-- [07 Functions for Manipulating Data in PostgreSQL](07_Functions_for_Manipulating_Data_in_PostgreSQL/)
-- [08 Introduction to Statistics](08_Introduction_to_Statistics/)
-- [09 Exploratory Data Analysis in SQL](09_Exploratory_Data_Analysis_in_SQL/)
-- [10 Data-Driven Decision Making in SQL](10_Data_Driven_Decision_Making_in_SQL/)
-- [11 Understanding Data Visualization](11_Understanding_Data_Visualization/)
-- [12 Data Communication Concepts](12_Data_Communication_Concepts/)
-- [13 Project - Analyzing Motorcycle Part Sales](13_Project_Analyzing_Motorcycle_Part_Sales/)
+# Modules & Skills
+
+| Module | What Learners Learn |
+|---|---|
+| **Introduction to SQL** | Relational databases basics; writing simple queries with `SELECT`; understanding how to retrieve data. |
+| **Intermediate SQL** | Selecting data, filtering with `WHERE`, applying aggregate functions (`SUM`, `AVG`, `COUNT`), sorting and grouping results. |
+| **Project: Analyzing Students' Mental Health** | Exploratory data analysis on a real dataset; identifying patterns, trends, and factors affecting mental health abroad. |
+| **Joining Data in SQL** | Using `INNER`, `LEFT`, `RIGHT`, `FULL` joins; cross joins, self joins; set operations (`UNION`, `INTERSECT`); subqueries. |
+| **Data Manipulation in SQL** | Conditional logic with `CASE`; subqueries and correlated queries; using CTEs; introduction to window functions. |
+| **PostgreSQL Summary Stats & Window Functions** | Ranking and paging with window functions; aggregate windows with frames; advanced statistical SQL operations. |
+| **Functions for Manipulating Data in PostgreSQL** | Handling data types; working with `DATE`/`TIME`; parsing & manipulating text; full-text search and PostgreSQL extensions. |
+| **Introduction to Statistics** | Summary stats, probability distributions, central limit theorem; correlation analysis and hypothesis testing. |
+| **Exploratory Data Analysis in SQL** | Exploring database contents; summarizing numeric data; analyzing categorical & unstructured text; working with timestamps. |
+| **Data-Driven Decision Making in SQL** | Business Intelligence basics; decision making with simple, advanced, and OLAP SQL queries. |
+| **Understanding Data Visualization** | Plotting distributions and relationships between variables; using color and shape effectively; building clear visualizations. |
+| **Data Communication Concepts** | Storytelling with data; preparing insights for communication; structuring reports; delivering effective oral presentations. |
+| **Project: Analyzing Motorcycle Part Sales** | Revenue analysis by product, date, and warehouse; building real-world queries to support business decisions. |
+
 

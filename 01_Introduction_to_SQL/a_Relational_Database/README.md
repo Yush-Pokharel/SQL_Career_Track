@@ -20,7 +20,7 @@ Databases are more powerful and secure than spreadsheets, handling larger data v
 - **Row (Record)** → an individual observation (e.g., Jasmin’s info)  
 - **Column (Field)** → a specific attribute (e.g., name, card_num)  
 
-📌 **Naming Conventions**:  
+**Naming Conventions**:  
 - lowercase names  
 - underscores instead of spaces (card_num)  
 - singular field names (name, not names)  

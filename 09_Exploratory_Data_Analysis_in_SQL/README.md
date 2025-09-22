@@ -1,4 +1,9 @@
 # 09 Exploratory Data Analysis in SQL
+> ER Diagram used in this module
+
+
+<img width="1926" height="1084" alt="image" src="https://github.com/user-attachments/assets/e00a890e-4b71-40a1-b59e-7d6206bda67f" />
+
 
 This chapter focuses on techniques for exploring and understanding data stored in a database using SQL. Many of the concepts in this chapter have already been covered earlier in the course. However, the materials here are organized around specific exploratory data analysis tasks and provide structured exercises to practice these skills.  
 

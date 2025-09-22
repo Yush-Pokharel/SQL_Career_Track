@@ -15,7 +15,7 @@ This section helps you understand the structure and contents of a database. You'
 ### b_Summarizing_and_Aggregating_Numeric_Data
 Here, you'll explore techniques for summarizing numeric data using SQL aggregate functions such as `SUM`, `AVG`, `MIN`, `MAX`, and `COUNT`. This section also covers grouping and filtering aggregated results, which is essential for identifying patterns, trends, and anomalies in numeric datasets.
 
-### c_Exploring_Categorical_and_Text
+### c_Exploring_Categorical_Data_and_Unstructured_Text
 This topic focuses on analyzing categorical and textual data. You will learn how to count occurrences of different categories, understand distributions, and manipulate text data to extract insights. Techniques include using string functions, case statements, and basic text transformations to prepare data for analysis.
 
 ### d_Working_with_Dates_and_Timestamps

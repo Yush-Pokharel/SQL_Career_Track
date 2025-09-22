@@ -1,4 +1,4 @@
-# c Exploring Categorical Data and Text
+# c Exploring Categorical Data and Unstructured Text
 
 ## 1. Trimming
 > Some of the street values in evanston311 include house numbers with # or / in them. In addition, some street values end in a ..
